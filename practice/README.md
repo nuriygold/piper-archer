@@ -47,6 +47,8 @@ The bridge is compiled locally with `swiftc` on first launch. Bindings are store
 
 ## Isolation and development
 
+Use the practice scripts for these presets: manually changing aircraft in a launcher opened with practice arguments can leave conflicting aircraft options. The scripts explicitly unset the Mac bundle’s `FG_LAUNCHER` variable, whose presence otherwise forces the selection screen even with the launcher disabled.
+
 Practice data uses a separate `FG_HOME` under the workspace and ignores existing autosave/settings. Set `FG_APP`, `FG_ROOT`, or `FG_PRACTICE_DIR` for different locations. Downloaded scenery is cached under `Scenery`; TerraSync is disabled during these starts after the KFTY cache was installed. Additional areas require scenery downloads.
 
 To inspect the experimental Archer deliberately:

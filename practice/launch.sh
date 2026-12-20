@@ -27,7 +27,7 @@ if [[ ! -f "$fgroot/defaults.xml" ]]; then
 fi
 
 args=(
-  --launcher=no
+  --disable-launcher
   "--fg-root=$fgroot"
   --no-default-config
   --ignore-autosave
@@ -84,5 +84,8 @@ if [[ ! -f "$practice_dir/UserData/KFTY-Controller.xml" ]]; then
   cp "$script_dir/controller-map.xml" "$practice_dir/UserData/KFTY-Controller.xml"
 fi
 bash "$script_dir/start-controller.sh"
+# The official Mac bundle sets FG_LAUNCHER; its presence forces the launcher,
+# even when --disable-launcher is passed. Practice scripts supply all options.
+unset FG_LAUNCHER
 export FG_HOME="$practice_dir/UserData"
 exec "$app/Contents/MacOS/FlightGear" "${args[@]}" "--config=$practice_dir/UserData/KFTY-Controller.xml"
