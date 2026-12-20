@@ -13,7 +13,7 @@
 
  <metrics>
    <wingarea unit="M2">16.71</wingarea>
-   <wingspan unit="M">35.00</wingspan>
+   <wingspan unit="FT">35.50</wingspan>
    <wing_incidence>2.00</wing_incidence>
    <chord unit="M">2.0</chord>
    <htailarea unit="M2">6.468</htailarea>

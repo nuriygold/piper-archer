@@ -1,9 +1,6 @@
 
 # Generic utility functions
 
-var true=1;
-var false=0;
-
 var show = func(what) {print(what,"\n");}
 
 var trange=func(il,i,ih,ol,oh) {

@@ -107,6 +107,12 @@
       <name>wind</name>
       <mode>looped</mode>
       <path>Sounds/wind.wav</path>
+      <condition>
+        <greater-than>
+          <property>velocities/airspeed-kt</property>
+          <value>0</value>
+        </greater-than>
+      </condition>
       <volume>
 	<property>velocities/airspeed-kt</property>
 	<factor>0.0005</factor>
@@ -259,6 +265,12 @@
       <name>rain</name>
       <mode>looped</mode>
       <path>Sounds/rain.wav</path>
+      <condition>
+        <greater-than>
+          <property>environment/rain-norm</property>
+          <value>0</value>
+        </greater-than>
+      </condition>
       <volume>
         <property>/environment/rain-norm</property>
         <factor>1.2</factor>

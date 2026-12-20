@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <sim>
+    <kfty-controller>
+      <enabled type="bool">true</enabled>
+      <deadzone type="double">0.12</deadzone>
+      <map>
+        <!-- Nonbliep Pro Controller: physical B, Y and X verified through macOS. -->
+        <brake type="string">b</brake>
+        <trim-up type="string">y</trim-up>
+        <trim-down type="string">x</trim-down>
+      </map>
+    </kfty-controller>
+  </sim>
+</PropertyList>

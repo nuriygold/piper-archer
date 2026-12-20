@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <name>kfty-practice-controls</name>
+  <layout>vbox</layout>
+  <x>20</x><y>40</y><padding>12</padding><modal>false</modal>
+  <group>
+    <layout>hbox</layout>
+    <text><label>KFTY - Pitch / Power / Trim</label></text>
+    <empty><stretch>1</stretch></empty>
+    <button><legend>X</legend><binding><command>dialog-close</command></binding></button>
+  </group>
+  <hrule/>
+  <text><property>/sim/kfty-controller/status</property><live>1</live></text>
+  <group>
+    <layout>hbox</layout>
+    <button><legend>G1000 flight display</legend><binding><command>nasal</command><script>kfty_avionics.show(1);</script></binding></button>
+    <button><legend>G1000 map display</legend><binding><command>nasal</command><script>kfty_avionics.show(2);</script></binding></button>
+  </group>
+  <text><label>Pitch attitude</label></text>
+  <text><property>/orientation/pitch-deg</property><format>%+.1f degrees</format><live>1</live></text>
+  <text><label>Left stick: forward/back for pitch, left/right for roll</label></text>
+  <hrule/>
+  <text><label>Power (throttle setting and engine RPM)</label></text>
+  <text><property>/sim/kfty-practice/power-label</property><live>1</live></text>
+  <group>
+    <layout>hbox</layout>
+    <button><legend>Power -5%</legend><binding><command>nasal</command><script>kfty_practice.power(-0.05);</script></binding></button>
+    <button><legend>Power +5%</legend><binding><command>nasal</command><script>kfty_practice.power(0.05);</script></binding></button>
+  </group>
+  <hrule/>
+  <text><label>Elevator trim (-1 nose up / +1 nose down)</label></text>
+  <text><property>/controls/flight/elevator-trim</property><format>Trim: %+.2f</format><live>1</live></text>
+  <group>
+    <layout>hbox</layout>
+    <button><legend>Trim nose up</legend><binding><command>nasal</command><script>kfty_practice.trim(-0.02);</script></binding></button>
+    <button><legend>Trim neutral</legend><binding><command>property-assign</command><property>/controls/flight/elevator-trim</property><value type="double">0</value></binding></button>
+    <button><legend>Trim nose down</legend><binding><command>nasal</command><script>kfty_practice.trim(0.02);</script></binding></button>
+  </group>
+  <hrule/>
+  <group>
+    <layout>hbox</layout>
+    <button><legend>Pause / resume</legend><binding><command>pause</command></binding></button>
+    <button><legend>Repeat current start</legend><binding><command>reset</command></binding></button>
+    <button><legend>Joystick configuration</legend><binding><command>dialog-show</command><dialog-name>joystick-config</dialog-name></binding></button>
+  </group>
+</PropertyList>

@@ -107110,7 +107110,7 @@ kids 0
 OBJECT poly
 name "dashboard top"
 loc -2.2000003 0.2000000 0.0000000
-texture "black-plastic.png"
+texture "Effects/glossy-black-plastic.png"
 texrep 1 1
 numvert 1122
 -0.0305865 0.1259208 0.0779645
@@ -128956,7 +128956,7 @@ kids 0
 OBJECT poly
 name "flap lever housing"
 loc -1.5100000 -0.4089999 0.0000000
-texture "black-plastic.png"
+texture "Effects/glossy-black-plastic.png"
 texrep 1 1
 numvert 129
 -0.0097976 0.0492556 0.0030000
