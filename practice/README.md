@@ -15,7 +15,7 @@ bash practice/launch.sh runway-08
 bash practice/launch.sh final-08
 ```
 
-The local workspace also contains double-clickable `g1000-*.command` files for those four starts. Starts use noon, calm wind, clear visibility and a paused cockpit. Runway starts have the engine idling and parking brake set. Release the parking brake with FlightGear's cockpit control before takeoff. Plus resumes the simulation.
+The local workspace also contains double-clickable `g1000-*.command` files for those four starts. Starts use noon, calm wind, clear visibility and a paused cockpit. Runway starts have the engine idling and parking brake set. Press **Shift+B** on the Mac keyboard to release the parking brake before takeoff (verified); press it again to reapply. Plus resumes the simulation.
 
 Final starts request a 1.5 NM, 3-degree approach at 70 knots with the engine running and landing flaps set. A brief engine initialization advances the aircraft before pausing, so the observed position and speed differ slightly from those requested values. This is simulator practice, not a calibrated aircraft training device.
 

@@ -10,6 +10,7 @@ Host: Apple Silicon Mac mini, macOS 26.4.1. Official FlightGear 2024.1.8, isolat
 - User moved both sticks; analog ranges and return to center were observed. Deadzone removes neutral drift. In-simulator pitch/rudder/steering response observed; raw full-range roll input verified.
 - User physically pressed D-pad, B, Plus, Y and X. Simulator flaps step/retract, held brake/release, trim up/down and pause/resume observed.
 - User held R, released, then held L. Throttle increased, held its released value, then decreased to zero.
+- Shift+B parking-brake toggle verified through keyboard input and live property changes (1 → 0 → 1). Controller reconnected after idle; full airborne reconnect behavior remains pending.
 - Pitch/power/trim panel readouts and actual power/trim buttons checked. Local repeat command and native panel use the same simulator reset command.
 - Shell syntax, XML parsing, Swift typecheck and whitespace checks passed. Code review findings about reconnect pause and clearing steering were corrected.
 
