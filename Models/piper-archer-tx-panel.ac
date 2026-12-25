@@ -5789,7 +5789,7 @@ kids 0
 OBJECT poly
 name "throttle quadrant trim"
 loc -1.9500000 -0.0850000 -0.0400000
-texture "black-plastic.png"
+texture "Effects/glossy-black-plastic.png"
 texrep 1 1
 numvert 254
 -0.0000001 0.0970000 0.0170000
